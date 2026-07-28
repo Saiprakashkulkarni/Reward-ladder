@@ -1,0 +1,6 @@
+{
+  "name": "EYFI Challenge - Reward Ladder",
+  "description": "Interactive, game-like Reward Ladder with battle pass progression, 3D cards, and 50 registration celebration for EYFI Challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
